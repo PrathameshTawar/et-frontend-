@@ -1,2 +1,2 @@
 # et-frontend-
-hello 
+this is a only frontend
